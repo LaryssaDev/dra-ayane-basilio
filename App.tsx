@@ -10,7 +10,7 @@ const FACEBOOK_LINK = "https://www.facebook.com/ayane.basilio/?_rdr";
 
 const EXPERT_IMAGES = {
   hero: "https://i.imgur.com/ms3hwRU.png",
-  about: "https://i.imgur.com/YbuxdEr.png", // Using one of the provided extra photos for About section
+  about: "https://i.imgur.com/TviVyZ1.jpeg", // Updated image
 };
 
 // Gallery of Results
@@ -203,7 +203,7 @@ const App: React.FC = () => {
             {/* Content */}
             <div className="w-full md:w-1/2 text-center md:text-left order-2 md:order-1 mt-6 md:mt-0">
               <div className="inline-flex items-center gap-2 px-3 py-1 bg-white border border-slate-200 rounded-full text-xs font-semibold text-emerald-700 tracking-wide uppercase mb-6 shadow-sm">
-                <MapPin size={12} /> Zona Leste - SP
+                <MapPin size={12} /> Rua Iososuke Okaue, 764 - Zona Leste
               </div>
               
               <h1 className="text-4xl md:text-6xl font-bold text-slate-900 leading-[1.1] mb-6">
@@ -463,7 +463,7 @@ const App: React.FC = () => {
           <div className="text-center md:text-left">
             <h3 className="font-bold text-xl text-slate-900">Dra. Ayane Basilio</h3>
             <p className="text-slate-500">Cirurgiã Dentista • CRO-SP 169559</p>
-            <p className="text-slate-500 text-sm mt-1">Zona Leste, São Paulo - SP</p>
+            <p className="text-slate-500 text-sm mt-1">Rua Iososuke Okaue, 764 - Em frente à Igreja Lírio - Zona Leste - SP</p>
           </div>
 
           <div className="flex items-center gap-6">
